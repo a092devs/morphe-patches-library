@@ -1,3 +1,45 @@
+# [2.5.0-dev.1](https://github.com/MorpheApp/morphe-patches-library/compare/v2.4.1...v2.5.0-dev.1) (2026-12-12)
+
+
+### Features
+
+* Add utilities to find the activity of a context and to set the alpha of a color ([dcedd13](https://github.com/MorpheApp/morphe-patches-library/commit/dcedd137bdd0fea1b34150a0fccd86ef183ed3b5))
+
+## [2.4.1](https://github.com/MorpheApp/morphe-patches-library/compare/v2.4.0...v2.4.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* Update Patcher dependency ([ed8472a](https://github.com/MorpheApp/morphe-patches-library/commit/ed8472a4a32e939797abe0a39a2101fabc4e4685))
+
+# [2.4.0](https://github.com/MorpheApp/morphe-patches-library/compare/v2.3.5...v2.4.0) (2026-12-09)
+
+
+### Features
+
+* Publish to Maven Central as io.github.morpheapp ([4d4c0e8](https://github.com/MorpheApp/morphe-patches-library/commit/4d4c0e8980845682a6d0b235010a61cffc169d38))
+
+# [2.4.0-dev.1](https://github.com/MorpheApp/morphe-patches-library/compare/v2.3.5...v2.4.0-dev.1) (2026-12-09)
+
+
+### Features
+
+* Publish to Maven Central as io.github.morpheapp ([4d4c0e8](https://github.com/MorpheApp/morphe-patches-library/commit/4d4c0e8980845682a6d0b235010a61cffc169d38))
+
+## [2.3.5](https://github.com/MorpheApp/morphe-patches-library/compare/v2.3.4...v2.3.5) (2026-12-09)
+
+
+### Bug Fixes
+
+* Use Morphe Patcher from Maven Central and no longer require a GitHub token ([0df9d68](https://github.com/MorpheApp/morphe-patches-library/commit/0df9d68c675f6960fad66c25718ce1d7ce483d31))
+
+## [2.3.4](https://github.com/MorpheApp/morphe-patches-library/compare/v2.3.3...v2.3.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* Write Kotlin type names for patch options in patches-list.json ([a2a24b8](https://github.com/MorpheApp/morphe-patches-library/commit/a2a24b846456c4bc6841e8636648e05ffa31708d))
+
 ## [2.3.3](https://github.com/MorpheApp/morphe-patches-library/compare/v2.3.2...v2.3.3) (2026-12-03)
 
 
